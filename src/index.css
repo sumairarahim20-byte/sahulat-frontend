@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --font-urdu: 'Noto Nastaliq Urdu', 'Plus Jakarta Sans', serif;
+    --sahulat-dark-green: #064E3B;
+    --sahulat-emerald: #059669;
+    --sahulat-mint: #E6F7EE;
+    --sahulat-mist: #F3FBF7;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background: linear-gradient(150deg, #F3FBF7 0%, #E2F5EB 52%, #F4FCF8 100%);
+    color: #052E16;
+    min-height: 100vh;
+  }
+
+  [dir='rtl'] body,
+  [dir='rtl'] {
+    font-family: var(--font-urdu), var(--font-sans);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
